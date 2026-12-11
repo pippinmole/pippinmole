@@ -17,8 +17,8 @@ src="https://img.shields.io/twitter/follow/pippinmole?logo=twitter&style=for-the
 ### My Projects
 
 * <img src="assets/emalias.png" width="16" height="16" alt="" /> [emalias.app](https://emalias.app/) - Secure email aliases that keep your personal address private and stop spam at the source.
-* [upkeep.sh](https://github.com/pippinmole/upkeep.sh) - Lightweight, self-hosted security monitoring for your servers, showing what to patch first.
 * <img src="assets/hackspot.png" width="16" height="16" alt="" /> [hackspot.dev](https://hackspot.dev/) - AI-generated hackathon ideas, each with a pitch and a scoped MVP.
+* [upkeep.sh](https://github.com/pippinmole/upkeep.sh) - Lightweight, self-hosted security monitoring for your servers, showing what to patch first.
 
 ### Skills
 
