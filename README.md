@@ -4,15 +4,21 @@ Hi 👋 My name is Jonathan
 Software Engineer
 -----------------
 
-Passionate full-stack application & library developer. 5 years experience in game development (Unity)
-* 🌍  I'm based in Sheffield, UK
+Passionate full-stack application & library developer. 5 years experience in backend and web development
+* 🌍  I'm based in Cambridge, UK
 * 🖥️  See my portfolio at [ruffles.pw](http://ruffles.pw/)
-* ✉️  You can contact me at [icondesk1@gmail.com](mailto:icondesk1@gmail.com)
+* ✉️  You can contact me at [jonathan.ruffles03@gmail.com](mailto:jonathan.ruffles03@gmail.com)
 * 🧠  I'm learning Golang
-* ⚡  Currently studying Software Engineering @ University of Sheffield, UK
+* ⚡  Graduated with 1st class honours in Software Engineering @ University of Sheffield, UK
 
 <a href="https://www.twitter.com/pippinmole" target="_blank" rel="noreferrer"><img
 src="https://img.shields.io/twitter/follow/pippinmole?logo=twitter&style=for-the-badge&color=0891b2&labelColor=1c1917"/></a>
+
+### My Projects
+
+* <img src="assets/emalias.png" width="16" height="16" alt="" /> [emalias.app](https://emalias.app/) - Secure email aliases that keep your personal address private and stop spam at the source.
+* [upkeep.sh](https://github.com/pippinmole/upkeep.sh) - Lightweight, self-hosted security monitoring for your servers, showing what to patch first.
+* <img src="assets/hackspot.png" width="16" height="16" alt="" /> [hackspot.dev](https://hackspot.dev/) - AI-generated hackathon ideas, each with a pitch and a scoped MVP.
 
 ### Skills
 
@@ -21,9 +27,3 @@ src="https://img.shields.io/twitter/follow/pippinmole?logo=twitter&style=for-the
 ### Socials
 
 <p align="left"> <a href="https://www.github.com/pippinmole" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" width="32" height="32" /></a> <a href="https://www.linkedin.com/in/jonathan-ruffles-b44b30196" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a> <a href="https://www.twitter.com/pippinmole" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /></a> <a href="https://www.youtube.com/c/UCROWCHDgV1bgbZvBgKu6yzA" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" width="32" height="32" /></a></p>
-
-### Badges
-
-<b>My GitHub Stats</b>
-
-<a href="http://www.github.com/pippinmole"><img src="https://github-readme-stats.vercel.app/api?username=pippinmole&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="pippinmole's GitHub stats" /></a>
